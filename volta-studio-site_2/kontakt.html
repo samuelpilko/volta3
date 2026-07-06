@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — VOLTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="page-transition"></div>
+<svg class="grain" xmlns="http://www.w3.org/2000/svg">
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noise)"/>
+</svg>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+
+<nav id="nav">
+  <div class="logo">VOLTA<span>°</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Domů</a></li>
+    <li><a href="prace.html">Práce</a></li>
+    <li><a href="o-nas.html">O nás</a></li>
+    <li><a href="sluzby.html">Služby</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="btn">Domluvit hovor</a>
+  <button class="nav-burger" id="navBurger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Domů</a>
+  <a href="prace.html">Práce</a>
+  <a href="o-nas.html">O nás</a>
+  <a href="sluzby.html">Služby</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="kontakt.html" class="btn btn-solid">Domluvit hovor</a>
+</div>
+
+<header class="page-hero">
+  <div class="eyebrow">Pojďme na to</div>
+  <h1>Napiš nám,<br>o čem <span style="color:var(--lime);">přemýšlíš.</span></h1>
+  <p class="page-hero-sub">Odpovídáme obvykle do 24 hodin. Žádné automatické odpovědi, žádné formuláře do černé díry.</p>
+</header>
+
+<section class="section-tight">
+  <div class="contact-grid">
+    <form class="contact-form reveal" id="contactForm">
+      <div class="field">
+        <label for="f-name">Jméno</label>
+        <input type="text" id="f-name" name="name" required placeholder="Jak se jmenuješ">
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input type="email" id="f-email" name="email" required placeholder="tvuj@email.cz">
+      </div>
+      <div class="field">
+        <label for="f-budget">Orientační rozpočet</label>
+        <select id="f-budget" name="budget">
+          <option value="do 100 000 Kč">do 100 000 Kč</option>
+          <option value="100 000 – 300 000 Kč" selected>100 000 – 300 000 Kč</option>
+          <option value="300 000 Kč a více">300 000 Kč a více</option>
+          <option value="ještě nevím">ještě nevím</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-message">O co jde?</label>
+        <textarea id="f-message" name="message" required placeholder="Pár vět o projektu, termínu, nebo čemkoliv, co bychom měli vědět."></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid" style="align-self:flex-start;">Odeslat</button>
+    </form>
+
+    <div class="contact-side reveal">
+      <div class="contact-side-item">
+        <div class="eyebrow">Email</div>
+        <a href="mailto:ahojvoltastudio@gmail.com" class="big-link">ahojvoltastudio@gmail.com</a>
+      </div>
+      <div class="contact-side-item">
+        <div class="eyebrow">Sídlo</div>
+        <p>Ostrava, Česká republika</p>
+      </div>
+      <div class="contact-side-item">
+        <div class="eyebrow">Odpovídá ti</div>
+        <p style="font-size:16px;font-weight:500;">Samuel Pilko</p>
+      </div>
+      <div class="contact-side-item">
+        <div class="eyebrow amber">Doba odezvy</div>
+        <p style="font-size:16px;font-weight:500;">Obvykle do 24 hodin</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">
+    <div class="logo">VOLTA<span>°</span></div>
+    <p>Digitální studio z Ostravy. Weby, produkty a značky s vlastní frekvencí.</p>
+  </div>
+  <div class="footer-col">
+    <h5>Navigace</h5>
+    <ul>
+      <li><a href="prace.html">Práce</a></li>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h5>Kontakt</h5>
+    <ul>
+      <li><a href="mailto:ahojvoltastudio@gmail.com">ahojvoltastudio@gmail.com</a></li>
+      <li>Ostrava, ČR</li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Volta Studio s.r.o.</span>
+    <span>Založil Samuel Pilko</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

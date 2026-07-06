@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOLTA — Studio digitálních zážitků</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="page-transition"></div>
+<svg class="grain" xmlns="http://www.w3.org/2000/svg">
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noise)"/>
+</svg>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+
+<nav id="nav">
+  <div class="logo">VOLTA<span>°</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Domů</a></li>
+    <li><a href="prace.html">Práce</a></li>
+    <li><a href="o-nas.html">O nás</a></li>
+    <li><a href="sluzby.html">Služby</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="btn">Domluvit hovor</a>
+  <button class="nav-burger" id="navBurger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Domů</a>
+  <a href="prace.html">Práce</a>
+  <a href="o-nas.html">O nás</a>
+  <a href="sluzby.html">Služby</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="kontakt.html" class="btn btn-solid">Domluvit hovor</a>
+</div>
+
+<header class="hero" style="min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:0 5vw; position:relative;">
+  <div style="max-width:1200px; padding-top:90px;">
+    <div class="eyebrow">Digitální studio · Ostrava</div>
+    <h1 style="font-family:var(--font-display); font-weight:700; font-size:clamp(48px,9vw,128px); line-height:0.96; letter-spacing:-0.03em; margin-top:24px;">
+      Myslíme<br>v <span class="flicker-in" style="color:var(--lime); display:inline-block;">napětí.</span>
+    </h1>
+    <p style="max-width:520px; margin-top:32px; font-size:18px; line-height:1.6; color:var(--muted);">Navrhujeme a stavíme weby, produkty a značky, které nikdo nepřeskočí. Žádné šablony — každý projekt dostane vlastní vizuální frekvenci.</p>
+    <div style="margin-top:44px; display:flex; gap:16px; align-items:center;">
+      <a href="prace.html" class="btn btn-solid">Prohlédnout práci</a>
+      <a href="kontakt.html" class="btn">Napsat nám</a>
+    </div>
+    <div style="margin-top:80px; display:flex; gap:60px; font-family:var(--font-mono); font-size:13px; color:var(--muted); flex-wrap:wrap;">
+      <div><b style="display:block;color:var(--text);font-size:15px;margin-bottom:4px;font-family:var(--font-body);font-weight:600;">47</b>projektů</div>
+      <div><b style="display:block;color:var(--text);font-size:15px;margin-bottom:4px;font-family:var(--font-body);font-weight:600;">12</b>zemí</div>
+      <div><b style="display:block;color:var(--text);font-size:15px;margin-bottom:4px;font-family:var(--font-body);font-weight:600;">2026</b>založeno</div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>SCROLL</span>
+    <div class="scroll-cue-line"></div>
+  </div>
+</header>
+
+<div class="marquee-wrap" id="marqueeWrap">
+  <div class="marquee">
+    <span><i>●</i>WEB DESIGN<i>●</i>BRAND SYSTEMS<i>●</i>MOTION<i>●</i>PRODUKTOVÝ DESIGN<i>●</i>INTERAKCE<i>●</i>STRATEGIE<i>●</i>WEB DESIGN<i>●</i>BRAND SYSTEMS<i>●</i>MOTION<i>●</i>PRODUKTOVÝ DESIGN<i>●</i>INTERAKCE<i>●</i>STRATEGIE</span>
+    <span><i>●</i>WEB DESIGN<i>●</i>BRAND SYSTEMS<i>●</i>MOTION<i>●</i>PRODUKTOVÝ DESIGN<i>●</i>INTERAKCE<i>●</i>STRATEGIE<i>●</i>WEB DESIGN<i>●</i>BRAND SYSTEMS<i>●</i>MOTION<i>●</i>PRODUKTOVÝ DESIGN<i>●</i>INTERAKCE<i>●</i>STRATEGIE</span>
+  </div>
+</div>
+
+<section class="surface-section">
+  <p class="pull-quote reveal">Nejsme agentura šablon. <span>Věříme</span>, že dobrý digitální produkt má svůj vlastní tón, rytmus a napětí — a naším úkolem je ho najít, ne ho vyrobit z formuláře.</p>
+</section>
+
+<div class="logos-wrap">
+  <div class="logos-track">
+    <span>Nocturne</span><span>Arka</span><span>Živel</span><span>Pulz</span><span>Bohumín Living</span><span>Stáj Trojan</span>
+    <span>Nocturne</span><span>Arka</span><span>Živel</span><span>Pulz</span><span>Bohumín Living</span><span>Stáj Trojan</span>
+  </div>
+</div>
+
+<section id="team">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Kdo za tím stojí</div>
+      <h2 class="section-title">Malý tým, plná odpovědnost za výsledek.</h2>
+    </div>
+    <a href="o-nas.html" class="btn">Více o nás</a>
+  </div>
+  <div class="team-grid reveal" style="max-width:280px;">
+    <div class="team-card">
+      <div class="team-monogram">SP</div>
+      <div>
+        <div class="team-name">Samuel Pilko</div>
+        <div class="team-role">Zakladatel & vývojář</div>
+      </div>
+    </div>
+  </div>
+  <p class="team-note reveal">To jsem já. Podle rozsahu projektu přizvávám specialisty na design, motion nebo copy z širší sítě spolupracovníků.</p>
+</section>
+
+<section class="voltage-section" id="voltage">
+  <canvas id="voltageCanvas"></canvas>
+  <div class="charge-label">Pole napětí</div>
+  <div class="charge-val" id="chargeVal">060 V</div>
+  <div class="voltage-overlay">
+    <h2>Cítíš to <span>napětí?</span></h2>
+    <p>Každý projekt, který stavíme, žije v poli mezi nápadem a uživatelem. Pohni myší a klikni — přesně takhle přemýšlíme o interakci.</p>
+  </div>
+  <div class="voltage-hint" id="voltageHint">Pohni myší, ať se pole nabije · <b>klikni</b> pro výboj</div>
+</section>
+
+<section id="work">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Vybraná práce</div>
+      <h2 class="section-title">Tři projekty. Plný archiv na samostatné stránce.</h2>
+    </div>
+    <a href="prace.html" class="btn">Všechny projekty</a>
+  </div>
+  <div class="case-grid case-grid-3 reveal">
+    <div class="case-card">
+      <div class="case-visual cv-1"><span class="idx">01</span><span class="tag">Brand + Web</span></div>
+      <div class="case-body">
+        <h3>Nocturne</h3>
+        <p>Platforma pro nezávislé hudebníky — od distribuce po komunitu fanoušků.</p>
+        <div class="case-stat">+180 % engagement po redesignu</div>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-visual cv-2"><span class="idx">02</span><span class="tag">Product Design</span></div>
+      <div class="case-body">
+        <h3>Arka</h3>
+        <p>Fintech nástroj pro tvůrce spravující příjmy z pěti platforem.</p>
+        <div class="case-stat">32 000 aktivních uživatelů za 6 měsíců</div>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-visual cv-3"><span class="idx">03</span><span class="tag">E-commerce</span></div>
+      <div class="case-body">
+        <h3>Živel</h3>
+        <p>Udržitelná módní značka — e-shop na rychlosti a story-driven produktovkách.</p>
+        <div class="case-stat">2.4× rychlejší checkout</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="surface-section">
+  <div class="stats-grid">
+    <div class="reveal"><div class="stat-num" data-count="47">0</div><div class="stat-label">dokončených projektů</div></div>
+    <div class="reveal"><div class="stat-num" data-count="12">0</div><div class="stat-label">zemí, kde klienti sídlí</div></div>
+    <div class="reveal"><div class="stat-num" data-count="94">0</div><div class="stat-label">% klientů se vrací</div></div>
+    <div class="reveal"><div class="stat-num" data-count="6">0</div><div class="stat-label">lidí v naší síti spolupracovníků</div></div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Reference</div>
+      <h2 class="section-title">Co říkají lidé, se kterými jsme stavěli.</h2>
+    </div>
+  </div>
+  <div class="testi-grid reveal">
+    <div class="testi-card">
+      <div class="testi-quote">"Poprvé jsme dostali web, který nevypadá jako každý druhý startup na trhu. A hlavně — funguje."</div>
+      <div class="testi-who"><div class="testi-avatar"></div><div><div class="testi-name">Kateřina Bláhová</div><div class="testi-role">CEO, Nocturne</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"Tým Volty myslí produktově, ne jen designově. To je u agentur vzácnost."</div>
+      <div class="testi-who"><div class="testi-avatar"></div><div><div class="testi-name">Marek Dvořák</div><div class="testi-role">Head of Product, Arka</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"Dodrželi termín, rozpočet i vizi. Zní to jednoduše, ale zažili jsme to poprvé."</div>
+      <div class="testi-who"><div class="testi-avatar"></div><div><div class="testi-name">Adéla Novotná</div><div class="testi-role">Zakladatelka, Živel</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="eyebrow">Máte projekt?</div>
+  <h2 class="reveal">Pojďme mu dát <span>napětí</span>.</h2>
+  <a href="kontakt.html" class="cta-btn reveal">Začněme</a>
+  <a href="mailto:ahojvoltastudio@gmail.com" class="cta-mail">ahojvoltastudio@gmail.com</a>
+</section>
+
+<footer>
+  <div class="footer-brand">
+    <div class="logo">VOLTA<span>°</span></div>
+    <p>Digitální studio z Ostravy. Weby, produkty a značky s vlastní frekvencí.</p>
+  </div>
+  <div class="footer-col">
+    <h5>Navigace</h5>
+    <ul>
+      <li><a href="prace.html">Práce</a></li>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h5>Kontakt</h5>
+    <ul>
+      <li><a href="mailto:ahojvoltastudio@gmail.com">ahojvoltastudio@gmail.com</a></li>
+      <li>Ostrava, ČR</li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Volta Studio s.r.o.</span>
+    <span>Založil Samuel Pilko</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

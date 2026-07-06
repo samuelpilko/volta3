@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Služby — VOLTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="page-transition"></div>
+<svg class="grain" xmlns="http://www.w3.org/2000/svg">
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noise)"/>
+</svg>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+
+<nav id="nav">
+  <div class="logo">VOLTA<span>°</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Domů</a></li>
+    <li><a href="prace.html">Práce</a></li>
+    <li><a href="o-nas.html">O nás</a></li>
+    <li><a href="sluzby.html">Služby</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="btn">Domluvit hovor</a>
+  <button class="nav-burger" id="navBurger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Domů</a>
+  <a href="prace.html">Práce</a>
+  <a href="o-nas.html">O nás</a>
+  <a href="sluzby.html">Služby</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="kontakt.html" class="btn btn-solid">Domluvit hovor</a>
+</div>
+
+<header class="page-hero">
+  <div class="eyebrow">Co děláme</div>
+  <h1>Tři balíčky.<br>Jedna <span style="color:var(--lime);">úroveň pozornosti.</span></h1>
+  <p class="page-hero-sub">Ceny jsou orientační výchozí body — každý projekt dostane přesnou nabídku po úvodním hovoru, kde probereme rozsah a cíle.</p>
+</header>
+
+<section class="section-tight">
+  <div class="pricing-grid reveal">
+
+    <div class="pricing-card">
+      <div class="pricing-name">Start</div>
+      <div class="pricing-price">15 000 Kč<span> / projekt</span></div>
+      <p class="pricing-desc">Pro nové značky a produkty, které potřebují silný první dojem.</p>
+      <ul class="pricing-list">
+        <li>Jednostránkový web nebo landing page</li>
+        <li>Vlastní vizuální identita (barvy, typografie)</li>
+        <li>Responzivní design + základní animace</li>
+        <li>Nasazení a předání zdrojových souborů</li>
+      </ul>
+      <a href="kontakt.html" class="btn">Domluvit hovor</a>
+    </div>
+
+    <div class="pricing-card featured">
+      <div class="pricing-badge">Nejčastější volba</div>
+      <div class="pricing-name">Growth</div>
+      <div class="pricing-price">30 000 Kč<span> / projekt</span></div>
+      <p class="pricing-desc">Pro firmy, které potřebují víc než jednu stránku — a interaktivní zážitek, co si lidé zapamatují.</p>
+      <ul class="pricing-list">
+        <li>Vícestránkový web (5–8 podstránek)</li>
+        <li>Kompletní design systém + brand identita</li>
+        <li>Vlastní interaktivní prvky a mikro-animace</li>
+        <li>SEO základ + optimalizace rychlosti</li>
+        <li>Jeden měsíc podpory po launchi</li>
+      </ul>
+      <a href="kontakt.html" class="btn btn-solid">Domluvit hovor</a>
+    </div>
+
+    <div class="pricing-card">
+      <div class="pricing-name">Scale</div>
+      <div class="pricing-price">Na míru<span> / dle rozsahu</span></div>
+      <p class="pricing-desc">Pro produkty s vlastní logikou — přihlašování, platby, administrace.</p>
+      <ul class="pricing-list">
+        <li>Produktový design + funkční aplikace</li>
+        <li>Backend, databáze, platební brána</li>
+        <li>Škálovatelná architektura</li>
+        <li>Průběžná spolupráce a rozvoj</li>
+      </ul>
+      <a href="kontakt.html" class="btn">Domluvit hovor</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="surface-section">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Oblasti</div>
+      <h2 class="section-title">Co konkrétně stavíme.</h2>
+    </div>
+  </div>
+  <div class="values-grid reveal">
+    <div class="value-card">
+      <div class="value-num">01</div>
+      <h4>Web & produktový design</h4>
+      <p>Od marketingových webů po plnohodnotné aplikace s vlastní logikou.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-num">02</div>
+      <h4>Brand identita</h4>
+      <p>Logo, barvy, typografie a tón hlasu, co drží pohromadě napříč kanály.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-num">03</div>
+      <h4>Motion & interakce</h4>
+      <p>Mikro-animace, přechody a interaktivní prvky, které dělají rozdíl mezi "hezké" a "nezapomenutelné".</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Časté otázky</div>
+      <h2 class="section-title">Co lidi zajímá nejčastěji.</h2>
+    </div>
+  </div>
+  <div class="accordion reveal">
+    <div class="accordion-item open">
+      <button class="accordion-q">Jak dlouho trvá typický projekt?</button>
+      <div class="accordion-a"><p>Landing page v balíčku Start zabere 3–4 týdny. Vícestránkový web v Growth balíčku obvykle 8–12 týdnů, v závislosti na rozsahu a rychlosti zpětné vazby.</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-q">Co když nevím přesně, co potřebuju?</button>
+      <div class="accordion-a"><p>To je většina klientů na začátku. Proto je první krok vždycky úvodní hovor zdarma — probereme cíle a navrhneme rozsah, který dává smysl pro tvůj rozpočet.</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-q">Poskytujete podporu i po dokončení?</button>
+      <div class="accordion-a"><p>Ano. Balíček Growth zahrnuje měsíc podpory po launchi. Pro dlouhodobější spolupráci nabízíme měsíční retainer podle potřeby.</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-q">Umíte pracovat s existující značkou?</button>
+      <div class="accordion-a"><p>Ano — nemusíme stavět od nuly. Rádi navážeme na existující vizuální identitu, nebo ji podle potřeby jemně posuneme dál.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="eyebrow">Nevíš, který balíček sedí tobě?</div>
+  <h2 class="reveal">Probereme to <span>na hovoru</span>.</h2>
+  <a href="kontakt.html" class="cta-btn reveal">Domluvit úvodní hovor</a>
+  <a href="mailto:ahojvoltastudio@gmail.com" class="cta-mail">ahojvoltastudio@gmail.com</a>
+</section>
+
+<footer>
+  <div class="footer-brand">
+    <div class="logo">VOLTA<span>°</span></div>
+    <p>Digitální studio z Ostravy. Weby, produkty a značky s vlastní frekvencí.</p>
+  </div>
+  <div class="footer-col">
+    <h5>Navigace</h5>
+    <ul>
+      <li><a href="prace.html">Práce</a></li>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h5>Kontakt</h5>
+    <ul>
+      <li><a href="mailto:ahojvoltastudio@gmail.com">ahojvoltastudio@gmail.com</a></li>
+      <li>Ostrava, ČR</li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Volta Studio s.r.o.</span>
+    <span>Založil Samuel Pilko</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
